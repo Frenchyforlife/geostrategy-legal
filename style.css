@@ -1,0 +1,12 @@
+/* GEOSTRATEGY web site: the pages around the game (legal pages, payment return). */
+:root { color-scheme: dark; }
+body { margin: 0; background: #06111a; color: #e8f1f5; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 22px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; letter-spacing: .5px; }
+h2 { font-size: 21px; margin: 32px 0 8px; color: #f2b531; }
+a { color: #37c6ff; }
+.todo { background: #4a3a0a; color: #ffd88a; padding: 0 4px; border-radius: 3px; }
+.note { color: #9fb3c0; font-size: 15px; }
+.card { background: #0c1a28; border: 1px solid #2d6496; border-radius: 10px; padding: 22px; margin-top: 40px; text-align: center; }
+.button { display: inline-block; background: #1d6fe0; color: #fff; padding: 12px 22px; border-radius: 6px; text-decoration: none; font-weight: 700; }
+footer { margin-top: 48px; font-size: 14px; color: #9fb3c0; }
